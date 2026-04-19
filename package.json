@@ -1,0 +1,23 @@
+{
+  "name": "crafty-mind-bot",
+  "version": "1.0.0",
+  "description": "Claude-powered Minecraft agent using OpenRouter and Mineflayer",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "web": "node web_server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthudson1223/crafty-mind-bot.git"
+  },
+  "author": "matthudson1223",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "mineflayer": "^4.14.0",
+    "vec3": "^0.1.7",
+    "ws": "^8.13.0"
+  }
+}

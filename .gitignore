@@ -1,0 +1,16 @@
+# Environment — never commit your API key
+.env
+
+# Dependencies
+node_modules/
+
+# Minecraft server files (downloaded separately via setup.sh)
+minecraft/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
